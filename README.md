@@ -85,3 +85,7 @@ https://github.com/paulwalko/faketec-co2
 https://github.com/hawkeyes0v0/pro-meshro
 * Using the excellent Wio SX1262 from Seeeeeeeeeeed.
 * Provides a JST PH 2.0mm connector mounting point for the battery.
+
+### Albatastic
+https://github.com/sqtactical
+* Several nice pcb designs that incorporate some of the recent lessons learned.
